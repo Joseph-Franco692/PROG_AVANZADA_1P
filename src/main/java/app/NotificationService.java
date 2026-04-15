@@ -5,10 +5,10 @@ public class NotificationService {
     private RedSocial redSocial;
     private SMS sms;
 
-    public NotificationService(){
-        this.emailService = new EmailService();
-        this.redSocial = new RedSocial();
-        this.sms = new SMS();
+    public NotificationService(EmailService emailService, RedSocial redSocial, SMS sms) {
+        this.emailService = emailService;
+        this.redSocial = redSocial;
+        this.sms = sms;
     }
 
     public void notificarUsuario(String usuario, String mensaje){
